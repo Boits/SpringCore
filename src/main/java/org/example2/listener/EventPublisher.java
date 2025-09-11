@@ -1,10 +1,14 @@
 package org.example2.listener;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Component;
 
+/**
+ * Субъект (Subject)
+ * Объект, за которым наблюдают.
+ * Он хранит список наблюдателей и уведомляет их об изменениях.
+ */
 @Component
 @RequiredArgsConstructor
 public class EventPublisher {
